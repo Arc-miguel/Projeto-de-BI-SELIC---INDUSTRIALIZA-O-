@@ -1,8 +1,8 @@
 # Selic & Industrialização no Brasil — Projeto de BI e Analytics (Fase 2)
 
 **Estudante:** Miguel Dornelles Cabral  
-**Instituição:** Pontifícia Universidade Católica do Rio Grande do Sul (PUCRS Online)  
-**Disciplina:** Projeto em Business Intelligence e Analytics (Baseado na Aula 10)  
+**Instituição:** Pontifícia Universidade Católica do Rio Grande do Sul PUCRS  
+**Disciplina:** Projeto em Business Intelligence e Analytics 
 
 ## 1. Visão Geral do Projeto
 Implementação completa de **Business Intelligence e Analytics** para investigar condições macroeconômicas que permitam reduzir a taxa básica de juros (**Selic**) sem romper o teto da meta de inflação (**IPCA ≤ 4,50%**), estimulando o investimento produtivo (**FBCF** e **Crédito PJ**) e a atividade industrial brasileira.
