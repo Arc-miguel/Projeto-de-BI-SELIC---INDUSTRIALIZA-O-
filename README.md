@@ -18,7 +18,7 @@ Implementação completa de **Business Intelligence e Analytics** para investiga
 | **FBCF & Crédito PJ (YoY %)** | Formação Bruta de Capital Fixo e concessões de crédito PJ | IBGE / BACEN SGS | Expansão do investimento fixo |
 | **Janela de Oportunidade** | $\text{Juro Real} > 4,5\% \land \text{IPCA} \le 4,50\% \land \text{NUCI} < 81,5\%$ | KPI Prescritivo (DW) | 7 trimestres (8,0% da série) |
 
-## 3. Como Executar no Google Colab
+## 3. Executando no Google Colab
 1. Abra `notebooks/Projeto_BI_Analytics_Fase2_Aula10_Colab.ipynb` no Google Colab;
 2. Instale as dependências (`pip install -r requirements.txt`);
 3. Execute as células sequencialmente para gerar o Data Warehouse, treinar os modelos `LinearRegression` (`scikit-learn`) e reproduzir os gráficos e simulações.
