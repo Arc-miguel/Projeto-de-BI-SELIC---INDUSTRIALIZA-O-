@@ -20,5 +20,5 @@ Implementação completa de **Business Intelligence e Analytics** para investiga
 
 ## 3. Executando no Google Colab
 1. Abra `notebooks/Projeto_BI_Analytics_Fase2_Aula10_Colab.ipynb` no Google Colab;
-2. Instale as dependências (`pip install -r requirements.txt`);
-3. Execute as células sequencialmente para gerar o Data Warehouse, treinar os modelos `LinearRegression` (`scikit-learn`) e reproduzir os gráficos e simulações.
+2. Instalar as dependências (`pip install -r requirements.txt`);
+3. Executando as células sequencialmente para gerar o Data Warehouse, treinar os modelos `LinearRegression` (`scikit-learn`) e reproduzir os gráficos e simulações.
